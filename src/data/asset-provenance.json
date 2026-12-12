@@ -1,0 +1,220 @@
+{
+  "source": "https://litora-circle.netlify.app",
+  "importedOn": "2026-10-02",
+  "assets": [
+    {
+      "path": "/images/authors/julianna-newland.webp",
+      "bytes": 9570
+    },
+    {
+      "path": "/images/authors/chimamanda-ngozi-adichie.webp",
+      "bytes": 5232
+    },
+    {
+      "path": "/images/authors/kazuo-ishiguro.jpg",
+      "bytes": 7445
+    },
+    {
+      "path": "/images/authors/isabel-allende.webp",
+      "bytes": 12506
+    },
+    {
+      "path": "/images/authors/colson-whitehead.webp",
+      "bytes": 12428
+    },
+    {
+      "path": "/images/books/all-up-in-your-bizness.jpg",
+      "bytes": 117612
+    },
+    {
+      "path": "/images/books/half-of-a-yellow-sun.jpg",
+      "bytes": 33969
+    },
+    {
+      "path": "/images/books/klara-and-the-sun.jpg",
+      "bytes": 37573
+    },
+    {
+      "path": "/images/books/the-house-of-the-spirits.jpg",
+      "bytes": 39379
+    },
+    {
+      "path": "/images/books/the-underground-railroad.jpg",
+      "bytes": 68349
+    },
+    {
+      "path": "/images/books/the-shadow-of-the-wind.webp",
+      "bytes": 9404
+    },
+    {
+      "path": "/images/books/my-brilliant-friend.webp",
+      "bytes": 22906
+    },
+    {
+      "path": "/images/books/things-fall-apart.jpg",
+      "bytes": 57975
+    },
+    {
+      "path": "/images/books/norwegian-wood.webp",
+      "bytes": 9818
+    },
+    {
+      "path": "/images/books/the-vanishing-half.jpg",
+      "bytes": 32607
+    },
+    {
+      "path": "/images/hero/reading-audience.jpg",
+      "bytes": 107539
+    },
+    {
+      "path": "/images/articles/writers-desk.jpg",
+      "bytes": 118444
+    },
+    {
+      "path": "/images/articles/library-at-night.jpg",
+      "bytes": 146498
+    },
+    {
+      "path": "/images/articles/writing-tips.jpg",
+      "bytes": 75404
+    },
+    {
+      "path": "/images/articles/reading-culture.jpg",
+      "bytes": 149709
+    },
+    {
+      "path": "/favicon.svg",
+      "bytes": 506
+    },
+    {
+      "path": "/images/books/crown-prince.jpg",
+      "bytes": 194219,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Title and author credits transcribed from supplied cover"
+    },
+    {
+      "path": "/images/books/they-were-soldiers.png",
+      "bytes": 126771,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Title and author credits transcribed from supplied cover"
+    },
+    {
+      "path": "/images/books/septemics.png",
+      "bytes": 24209,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Title and author credits transcribed from supplied cover"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-05.png",
+      "bytes": 869636,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-11.jpg",
+      "bytes": 20105,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-10.jpg",
+      "bytes": 28816,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-09.jpg",
+      "bytes": 29207,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-07.png",
+      "bytes": 227401,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-04.png",
+      "bytes": 461529,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-02.jpg",
+      "bytes": 537745,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "assets/unassigned/document-portrait-08.jpg",
+      "bytes": 31918,
+      "source": "https://docs.google.com/document/d/1lD7U0RPz0barcHmF5aNWzGSspE8Z44vUJgx5fKh4haE/edit",
+      "importedOn": "2026-11-12",
+      "mappingStatus": "Unassigned: identity and profile-use permission not established; excluded from published assets"
+    },
+    {
+      "path": "/images/authors/jim-marshall.png",
+      "bytes": 302038,
+      "sourceFilename": "jim marshall headshot.png",
+      "mappingEvidence": "Owner-supplied author filename matched existing catalogue name",
+      "permissionBasis": "Owner explicitly supplied assets for website use and requested matched photographs be added",
+      "authorId": "jim-marshall"
+    },
+    {
+      "path": "/images/authors/w-d-kilpack-iii.png",
+      "bytes": 1519435,
+      "sourceFilename": "author w.d (2).png",
+      "mappingEvidence": "Owner-supplied author filename matched existing catalogue name and unique W. D. initials",
+      "permissionBasis": "Owner explicitly supplied assets for website use and requested matched photographs be added",
+      "authorId": "w-d-kilpack-iii"
+    },
+    {
+      "path": "assets/unassigned/uploaded-images.jpg",
+      "bytes": 19143,
+      "sourceFilename": "images.jpg",
+      "mappingStatus": "Unassigned; generic filename or incomplete surname evidence; profile-use permission unconfirmed"
+    },
+    {
+      "path": "assets/unassigned/uploaded-images-(3).jpg",
+      "bytes": 24403,
+      "sourceFilename": "images (3).jpg",
+      "mappingStatus": "Unassigned; generic filename or incomplete surname evidence; profile-use permission unconfirmed"
+    },
+    {
+      "path": "assets/unassigned/uploaded-images-(1).jpg",
+      "bytes": 22009,
+      "sourceFilename": "images (1).jpg",
+      "mappingStatus": "Unassigned; generic filename or incomplete surname evidence; profile-use permission unconfirmed"
+    },
+    {
+      "path": "assets/unassigned/uploaded-images-(2).jpg",
+      "bytes": 23130,
+      "sourceFilename": "images (2).jpg",
+      "mappingStatus": "Unassigned; generic filename or incomplete surname evidence; profile-use permission unconfirmed"
+    },
+    {
+      "path": "assets/unassigned/uploaded-cptwolf_korea1972_colorized(13)-copy.jpg",
+      "bytes": 6508295,
+      "sourceFilename": "cptwolf_korea1972_colorized(13) copy.jpg",
+      "mappingStatus": "Retained unused copy; owner confirmed Marvin J. Wolf; published original is /images/authors/marvin-j-wolf.jpg"
+    },
+    {
+      "path": "/images/authors/marvin-j-wolf.jpg",
+      "bytes": 6508295,
+      "sourceFilename": "cptwolf_korea1972_colorized(13) copy.jpg",
+      "authorId": "marvin-j-wolf",
+      "mappingEvidence": "Owner explicitly identified the attached photograph as Marvin J. Wolf and requested its use."
+    }
+  ]
+}
